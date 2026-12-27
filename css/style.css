@@ -1,3 +1,4 @@
+@font-face{font-family:'Inter Fallback';src:local('Arial'),local('Liberation Sans'),local('Helvetica');size-adjust:107.12%;ascent-override:90.44%;descent-override:22.52%;line-gap-override:0%}
 /* VOICE: quiet, confident, a student researcher's name card
    IDEA: a printed one-page resume with a living portrait at the top
    PICTURE: the 3D cartoon of me, borderless on white
@@ -6,7 +7,7 @@
 :root{color-scheme:light;--ink:#0a0a0a;--soft:#6b6b6b;--faint:#737373;--deco:#a3a3a3;--line:#ececec;--wash:#f6f6f6}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{margin:0;background:#fff;color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.55 Inter,'Inter Fallback',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--deco);transition:text-decoration-color .2s}a:hover{text-decoration-color:var(--ink)}
 main{max-width:1480px;margin:0 auto;padding:clamp(16px,3vw,32px) clamp(20px,3vw,48px) 40px}
 header{text-align:center}
