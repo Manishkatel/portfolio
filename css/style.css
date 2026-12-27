@@ -81,6 +81,6 @@ header footer{margin:22px 0 0;padding:0;border:0;text-align:left;font-size:11px}
 .sg li:hover{border-color:var(--ink);color:var(--ink)}
 @media(max-width:960px){.sideskills{max-width:480px;margin:16px auto 0}.sg ul{justify-content:center}}
 .hfit{width:100%}
-.intro{margin:0 0 18px}.intro video{display:block;width:100%;height:auto;aspect-ratio:1280/704;background:#000;border-radius:6px}
-.intro figcaption{margin-top:8px;color:var(--soft);font-size:12px}
-.about h3{margin:0 0 8px}.about p{color:#2a2a2a;font-size:14px;max-width:760px}
+.intro{margin:0}.intro h3{margin:0 0 10px}.intro video{display:block;width:100%;height:auto;aspect-ratio:1280/704;background:#000;border-radius:6px}
+.intro figcaption{margin-top:10px;color:var(--soft);font-size:13px}
+.intro video::cue{font-size:60%;line-height:1.35;color:#fff;background:rgba(0,0,0,.55)}
