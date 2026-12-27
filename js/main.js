@@ -1,5 +1,5 @@
 {const tabs=[...document.querySelectorAll('.tabs a')],secs=[...document.querySelectorAll('.panel section')];
-const show=id=>{if(!secs.some(x=>x.id===id))id='experience';secs.forEach(x=>x.classList.toggle('on',x.id===id));tabs.forEach(t=>t.classList.toggle('on',t.hash==='#'+id));document.querySelector('.panel').scrollTop=0;};
+const show=id=>{document.querySelectorAll('.panel video').forEach(v=>{if(id!=='home')v.pause()});if(!secs.some(x=>x.id===id))id='home';secs.forEach(x=>x.classList.toggle('on',x.id===id));tabs.forEach(t=>t.classList.toggle('on',t.hash==='#'+id));document.querySelector('.panel').scrollTop=0;};
 tabs.forEach(t=>t.addEventListener('click',e=>{e.preventDefault();show(t.hash.slice(1));history.replaceState(null,'',t.hash);}));
 show(location.hash.slice(1));
 /* scale content so each column fills the screen exactly */
