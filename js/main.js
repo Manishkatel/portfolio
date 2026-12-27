@@ -15,7 +15,7 @@ addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);ad
   const clips=[idle,wave,wink];
   // draw the active clip on a canvas, so the browser shows no video overlay buttons (enhance, picture-in-picture)
   const cv=$('cv'), cx=cv.getContext('2d');
-  const still=new Image(); still.src='avatar_still.png';
+  const still=new Image(); still.src='assets/img/avatar_still.png';
   let cur=null, timer=null;
   cx.fillStyle='#fff';
   const put=(src,c=cx)=>{ const w=src.videoWidth||src.naturalWidth, h=src.videoHeight||src.naturalHeight; c.filter='brightness(1.025)'; c.drawImage(src,(1024-w*768/h)/2,0,w*768/h,768); c.filter='none'; };
