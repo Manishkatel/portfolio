@@ -7,91 +7,7 @@
 <meta name="description" content="Manish Katel, computer science student and AI research assistant at the University of Southern Mississippi.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-/* VOICE: quiet, confident, a student researcher's name card
-   IDEA: a printed one-page resume with a living portrait at the top
-   PICTURE: the 3D cartoon of me, borderless on white
-   COLOUR and TYPE: black on white, one grey for dates and labels, Inter
-   LAYOUT: one 720px column; section label left, content right on wide screens */
-:root{color-scheme:light;--ink:#0a0a0a;--soft:#6b6b6b;--faint:#a3a3a3;--line:#ececec;--wash:#f6f6f6}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{margin:0;background:#fff;color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--faint);transition:text-decoration-color .2s}a:hover{text-decoration-color:var(--ink)}
-main{max-width:1480px;margin:0 auto;padding:clamp(16px,3vw,32px) clamp(20px,3vw,48px) 40px}
-header{text-align:center}
-.bubble{position:relative;width:min(240px,64vw);aspect-ratio:4/3;height:auto;margin:0 auto 2px;overflow:hidden;cursor:pointer;border:0;background:#fff;padding:0;display:block;-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent)}
-.bubble video{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}
-.bubble canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;display:block}
-.bubble:focus{outline:none}.bubble:focus-visible{outline:1px dashed #000;outline-offset:4px}
-h1{font-size:clamp(30px,4.5vw,42px);line-height:1.05;letter-spacing:-.025em;margin:0 0 6px;font-weight:700}
-.lead{margin:0 auto;max-width:620px;color:var(--soft);font-size:14px;line-height:1.5;text-wrap:balance}.lead b{color:var(--ink);font-weight:500}
-.tagrow{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:5px;max-width:680px;margin:12px auto 0;padding:0}.tagrow li.br{flex-basis:100%;height:0;padding:0;border:0}.tagrow li{margin:0;font-size:12px;line-height:1;padding:6px 11px;background:var(--wash);border-radius:999px;color:#333}
-.social{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:14px 0 0}
-.social a{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border:1px solid var(--ink);border-radius:999px;text-decoration:none;font-weight:500;font-size:13px}
-.social a{transition:background .2s,color .2s}.social a:hover{background:var(--ink);color:#fff}.social a.primary{background:var(--ink);color:#fff}.social a.primary:hover{background:#333;border-color:#333}
-.social svg{width:15px;height:15px;flex:none}
-nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 0;margin:22px 0 0;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
-nav a{position:relative;text-decoration:none;color:var(--soft);padding:6px 26px;transition:color .2s}nav a+a::before{content:"";position:absolute;left:0;top:50%;width:1px;height:12px;margin-top:-6px;background:var(--line)}nav a::after{content:"";position:absolute;left:26px;right:26px;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transition:transform .25s}nav a:hover{color:var(--ink)}nav a:hover::after{transform:scaleX(1)}
-section{display:grid;grid-template-columns:170px minmax(0,1fr);gap:6px 40px;padding:26px 0;border-top:1px solid var(--line);counter-increment:sec}main{counter-reset:sec}
-section:first-of-type{margin-top:22px}
-h2{font-size:11px;font-weight:600;color:var(--ink);margin:4px 0 0;letter-spacing:.12em;text-transform:uppercase;position:sticky;top:16px;align-self:start}h2::before{content:counter(sec,decimal-leading-zero);color:var(--faint);margin-right:12px;font-variant-numeric:tabular-nums}
-.item+.item{margin-top:20px;padding-top:20px;border-top:1px dashed var(--line)}
-.top{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;flex-wrap:wrap}
-h3{font-size:16px;font-weight:600;margin:0;line-height:1.35;letter-spacing:-.01em}
-.date{color:var(--soft);font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
-.sub{color:var(--soft);font-size:13px;margin:1px 0 6px}
-ul{margin:0;padding-left:18px}li{margin:3px 0;color:#2a2a2a}li::marker{color:var(--faint)}
-.sub2{margin:12px 0 2px;font-size:14px;font-weight:600}
-.sub2 .date{font-weight:400;margin-left:8px}
-.tags{color:var(--soft);font-size:12px;margin:2px 0 6px;letter-spacing:.01em}
-.ext{font-size:14px;font-weight:500;white-space:nowrap}
-.skgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 32px}@media(max-width:1000px){.skgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.skgrid{grid-template-columns:minmax(0,1fr)}}.sklist{list-style:none;padding:0}.sklist li{margin:0;padding:6px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:190px minmax(0,1fr);gap:2px 20px}.sklist li:first-child{padding-top:0}.sklist li:last-child{border-bottom:0}@media(max-width:760px){.sklist li{grid-template-columns:minmax(0,1fr)}}.skills b{font-weight:600}
-p{margin:0 0 8px}
-footer{text-align:center;color:var(--faint);font-size:12px;margin-top:4px;padding-top:18px;border-top:1px solid var(--line);letter-spacing:.02em}
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
-@media(max-width:760px){section{grid-template-columns:minmax(0,1fr);gap:10px;padding:22px 0}h2{position:static}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
-/* sidebar layout */
-main{display:grid;grid-template-columns:360px minmax(0,1fr);column-gap:clamp(40px,5vw,80px);max-width:1600px;padding-top:0;padding-bottom:0}
-header{grid-column:1;grid-row:1/span 20;text-align:left;position:sticky;top:0;align-self:start;height:100vh;display:flex;flex-direction:column;justify-content:center;padding:32px 0}
-header .bubble{margin:0 0 6px -14px}
-header .lead{margin:0;max-width:none}
-header .tagrow{justify-content:flex-start;margin:14px 0 0;max-width:none}
-header .social{justify-content:flex-start}
-@media(min-width:961px){header nav{flex-direction:column;align-items:flex-start;gap:2px;margin-top:26px}header nav a{padding:5px 0 5px 0;display:flex;align-items:center;gap:0;transition:color .2s,gap .25s}header nav a+a::before{display:none}header nav a::after{display:none}header nav a span{display:block;width:0;height:1px;background:var(--ink);transition:width .25s}header nav a:hover{gap:10px}header nav a:hover span{width:22px}}
-main>section,main>footer{grid-column:2}
-section:first-of-type{margin-top:0;border-top:0;padding-top:clamp(32px,6vh,64px)}
-main>footer{text-align:left;padding-bottom:32px}
-@media(max-width:960px){main{grid-template-columns:minmax(0,1fr);padding-top:24px}header{grid-row:auto;position:static;height:auto;text-align:center;align-items:center;padding:0 0 8px}header .bubble{margin:0 auto 2px}header .tagrow,header .social,header nav{justify-content:center}main>section,main>footer{grid-column:1}section:first-of-type{border-top:1px solid var(--line);padding-top:26px}main>footer{text-align:center}}
-/* one-screen tabs layout */
-html,body{height:100%}
-main{height:100vh;grid-template-rows:100vh}
-header{grid-row:1;height:100vh;padding:20px 0;justify-content:flex-start}
-header footer{margin:22px 0 0;padding:0;border:0;text-align:left;font-size:11px}
-.panel{grid-column:2;grid-row:1;height:100vh;overflow-y:auto;padding:14px 4px 4px 0;scrollbar-width:thin}
-.tabs{display:flex;justify-content:flex-start;gap:0;margin:0 0 14px;border-bottom:1px solid var(--line);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;position:sticky;top:-14px;background:#fff;z-index:2;padding-top:0}
-.tabs a{position:relative;text-decoration:none;color:var(--soft);padding:12px 0 12px;margin-right:36px;transition:color .2s}
-.tabs a::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .25s}
-.tabs a::before{display:none}.tabs a:hover{color:var(--ink)}.tabs a.on{color:var(--ink)}.tabs a.on::after{transform:scaleX(1)}
-.panel section{display:none;grid-template-columns:minmax(0,1fr);border:0;padding:0;margin:0}
-.panel section.on{display:block}
-.panel section h2{display:none}
-@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
-.sklist li{padding:7px 0;grid-template-columns:200px minmax(0,1fr)}
-.sklist li:first-child{padding-top:0}
-.item+.item{margin-top:16px;padding-top:16px}
-.panel li{margin:1px 0;font-size:14px;line-height:1.5}.panel .sub2{margin:9px 0 1px}.panel .sub{margin:0 0 4px}.item+.item{margin-top:12px;padding-top:12px}
-@media(max-width:960px){html,body{height:auto}main{height:auto;grid-template-rows:auto}header{height:auto}header footer{text-align:center}.panel{grid-column:1;grid-row:auto;height:auto;overflow:visible;padding:8px 0 32px}.tabs{top:0;justify-content:center}.tabs a{margin:0 16px}}
-@media(prefers-reduced-motion:reduce){.panel section.on{animation:none}}
-.sideskills{margin:18px 0 0;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:10px}
-.sgl{margin:0 0 5px;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
-.sg ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px}
-.sg li{margin:0;font-size:11.5px;line-height:1;padding:5px 8px;border:1px solid var(--line);border-radius:5px;color:#333;background:#fff;transition:border-color .2s,color .2s}
-.sg li:hover{border-color:var(--ink);color:var(--ink)}
-@media(max-width:960px){.sideskills{max-width:480px;margin:16px auto 0}.sg ul{justify-content:center}}
-.hfit{width:100%}
-</style>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <main>
@@ -210,51 +126,6 @@ header footer{margin:22px 0 0;padding:0;border:0;text-align:left;font-size:11px}
 </div>
 
 </main>
-<script>
-{const tabs=[...document.querySelectorAll('.tabs a')],secs=[...document.querySelectorAll('.panel section')];
-const show=id=>{if(!secs.some(x=>x.id===id))id='experience';secs.forEach(x=>x.classList.toggle('on',x.id===id));tabs.forEach(t=>t.classList.toggle('on',t.hash==='#'+id));document.querySelector('.panel').scrollTop=0;};
-tabs.forEach(t=>t.addEventListener('click',e=>{e.preventDefault();show(t.hash.slice(1));history.replaceState(null,'',t.hash);}));
-show(location.hash.slice(1));
-/* scale content so each column fills the screen exactly */
-const wide=matchMedia('(min-width:961px)');
-const fit=()=>{const sec=document.querySelector('.panel section.on'),pn=document.querySelector('.panel'),tb=document.querySelector('.tabs');
-  if(sec){sec.style.zoom=1;if(wide.matches){const room=pn.clientHeight-tb.offsetHeight-parseFloat(getComputedStyle(tb).marginBottom)-parseFloat(getComputedStyle(pn).paddingTop)-parseFloat(getComputedStyle(pn).paddingBottom)-2;let lo=.6,hi=1.25;for(let i=0;i<14;i++){const m=(lo+hi)/2;sec.style.zoom=m;(sec.getBoundingClientRect().height<=room?lo=m:hi=m)}sec.style.zoom=lo;}}
-  const hd=document.querySelector('header'),inner=hd.querySelector('.hfit');if(inner){inner.style.zoom=1;if(wide.matches){const room=hd.clientHeight-40;let lo=.6,hi=1.25;for(let i=0;i<14;i++){const m=(lo+hi)/2;inner.style.zoom=m;(inner.getBoundingClientRect().height<=room?lo=m:hi=m)}inner.style.zoom=lo;}}};
-tabs.forEach(t=>t.addEventListener('click',()=>requestAnimationFrame(fit)));
-addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);addEventListener('load',fit);fit();}
-{
-  const $=id=>document.getElementById(id);
-  const idle=$('idle'), wave=$('wave'), wink=$('wink'), b=$('bubble');
-  const clips=[idle,wave,wink];
-  // draw the active clip on a canvas, so the browser shows no video overlay buttons (enhance, picture-in-picture)
-  const cv=$('cv'), cx=cv.getContext('2d');
-  const still=new Image(); still.src='avatar_still.png';
-  let cur=null, timer=null;
-  cx.fillStyle='#fff';
-  const put=(src,c=cx)=>{ const w=src.videoWidth||src.naturalWidth, h=src.videoHeight||src.naturalHeight; c.filter='brightness(1.025)'; c.drawImage(src,(1024-w*768/h)/2,0,w*768/h,768); c.filter='none'; };
-  // crossfade: when the clip changes, the last picture fades out over the new one
-  const snap=document.createElement('canvas'); snap.width=1024; snap.height=768; const sx=snap.getContext('2d');
-  let fadeT=0; const FADE=280;
-  const switchTo=v=>{ if(v===cur) return; sx.clearRect(0,0,1024,768); sx.drawImage(cv,0,0); fadeT=performance.now(); cur=v; };
-  (function draw(){
-    cx.fillRect(0,0,1024,768);
-    if(cur&&cur.readyState>=2) put(cur); else if(still.complete&&still.naturalWidth) put(still);
-    const k=1-(performance.now()-fadeT)/FADE; if(k>0){ cx.globalAlpha=k; cx.drawImage(snap,0,0); cx.globalAlpha=1; }
-    requestAnimationFrame(draw);
-  })();
-  // the idle clip loops nonstop in the background; wave and wink play over it, then it fades back
-  const rest=()=>{ clearTimeout(timer); idle.currentTime=0; switchTo(idle); if(idle.paused) idle.play().catch(()=>{}); };
-  const play=v=>{ clearTimeout(timer); for(const x of clips) if(x!==v&&x!==idle) x.pause(); v.currentTime=0; v.playbackRate=v===wink?1.5:1; v.play().then(()=>switchTo(v)).catch(()=>{ rest(); }); };
-  wink.defaultPlaybackRate=1.5;
-  for(const v of clips){ v.loop=(v===idle); v.addEventListener('ended',()=>{ if(cur===v) rest(); }); }
-  // hover: wave hi. click: wink.
-  b.addEventListener('mouseenter',()=>{ if(cur===idle||cur===null) play(wave); });
-  b.addEventListener('click',()=>play(wink));
-  // first visit: say hi
-  let seen=false; try{ seen=localStorage.getItem('avatar_hi')==='1'; localStorage.setItem('avatar_hi','1'); }catch(e){}
-  idle.play().catch(()=>{});
-  if(!seen){ setTimeout(()=>play(wave),600); } else rest();
-}
-</script>
+<script src="js/main.js" defer></script>
 </body>
 </html>
