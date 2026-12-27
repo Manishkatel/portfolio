@@ -1,0 +1,16 @@
+# Manish Katel
+
+> Personal portfolio of Manish Katel, a computer science student (B.S., Jan 2025 – May 2028) and AI research assistant at The University of Southern Mississippi. His work covers AI for construction safety, machine learning security research and full-stack web development.
+
+## Pages
+
+- [Home](https://www.manishkatel.com.np/#home): a short introduction video, generated with his Digital-Twin LoRA project
+- [Construction AI Research](https://www.manishkatel.com.np/#construction): research assistant work on video and image LoRAs for construction safety training, and telematics survey research
+- [Cyber Innovation Lab Research](https://www.manishkatel.com.np/#cyber): machine learning research on network anomaly, Android malware, phishing and quishing detection
+- [Projects](https://www.manishkatel.com.np/#projects): web apps and software projects with links to their code
+
+## Links
+
+- [GitHub](https://github.com/Manishkatel)
+- [LinkedIn](https://www.linkedin.com/in/manish-katel-34201b285/)
+- [Digital-Twin LoRA](https://github.com/Manishkatel/Digital-Twin-LoRA)
