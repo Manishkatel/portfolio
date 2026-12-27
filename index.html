@@ -126,8 +126,8 @@
 </header>
 
 <div class="panel">
-<nav class="tabs" role="tablist"><a href="#home">Home</a><a href="#experience">Experience</a><a href="#projects">Projects</a></nav>
-<section id="home" class="on">
+<nav class="tabs" role="tablist" aria-label="Sections"><a href="#home" role="tab" id="tab-home" aria-controls="home" aria-selected="true">Home</a><a href="#experience" role="tab" id="tab-experience" aria-controls="experience" aria-selected="false" tabindex="-1">Experience</a><a href="#projects" role="tab" id="tab-projects" aria-controls="projects" aria-selected="false" tabindex="-1">Projects</a></nav>
+<section id="home" class="on" role="tabpanel" aria-labelledby="tab-home">
   <h2>Home</h2>
   <div>
     <figure class="intro">
@@ -146,7 +146,7 @@
   </div>
 </section>
 
-<section id="experience">
+<section id="experience" role="tabpanel" aria-labelledby="tab-experience">
   <h2>Experience</h2>
   <div>
     <div class="item">
@@ -198,7 +198,7 @@
   </div>
 </section>
 
-<section id="projects">
+<section id="projects" role="tabpanel" aria-labelledby="tab-projects">
   <h2>Projects</h2>
   <div>
     <div class="item">

@@ -1,6 +1,7 @@
 {const tabs=[...document.querySelectorAll('.tabs a')],secs=[...document.querySelectorAll('.panel section')];
-const show=id=>{document.querySelectorAll('.panel video').forEach(v=>{if(id!=='home')v.pause()});if(!secs.some(x=>x.id===id))id='home';secs.forEach(x=>x.classList.toggle('on',x.id===id));tabs.forEach(t=>t.classList.toggle('on',t.hash==='#'+id));document.querySelector('.panel').scrollTop=0;};
+const show=id=>{document.querySelectorAll('.panel video').forEach(v=>{if(id!=='home')v.pause()});if(!secs.some(x=>x.id===id))id='home';secs.forEach(x=>x.classList.toggle('on',x.id===id));tabs.forEach(t=>{const on=t.hash==='#'+id;t.classList.toggle('on',on);t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;});document.querySelector('.panel').scrollTop=0;};
 tabs.forEach(t=>t.addEventListener('click',e=>{e.preventDefault();show(t.hash.slice(1));history.replaceState(null,'',t.hash);}));
+tabs.forEach((t,i)=>t.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(e.key==='Home'||e.key==='End'||k){e.preventDefault();const n=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+k+tabs.length)%tabs.length;tabs[n].focus();tabs[n].click();}}));
 show(location.hash.slice(1));
 /* scale content so each column fills the screen exactly */
 const wide=matchMedia('(min-width:961px)');
