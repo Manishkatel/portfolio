@@ -3,11 +3,11 @@
    PICTURE: the 3D cartoon of me, borderless on white
    COLOUR and TYPE: black on white, one grey for dates and labels, Inter
    LAYOUT: one 720px column; section label left, content right on wide screens */
-:root{color-scheme:light;--ink:#0a0a0a;--soft:#6b6b6b;--faint:#a3a3a3;--line:#ececec;--wash:#f6f6f6}
+:root{color-scheme:light;--ink:#0a0a0a;--soft:#6b6b6b;--faint:#737373;--deco:#a3a3a3;--line:#ececec;--wash:#f6f6f6}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:#fff;color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--faint);transition:text-decoration-color .2s}a:hover{text-decoration-color:var(--ink)}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--deco);transition:text-decoration-color .2s}a:hover{text-decoration-color:var(--ink)}
 main{max-width:1480px;margin:0 auto;padding:clamp(16px,3vw,32px) clamp(20px,3vw,48px) 40px}
 header{text-align:center}
 .bubble{position:relative;width:min(240px,64vw);aspect-ratio:4/3;height:auto;margin:0 auto 2px;overflow:hidden;cursor:pointer;border:0;background:#fff;padding:0;display:block;-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent)}
@@ -31,7 +31,7 @@ h2{font-size:11px;font-weight:600;color:var(--ink);margin:4px 0 0;letter-spacing
 h3{font-size:16px;font-weight:600;margin:0;line-height:1.35;letter-spacing:-.01em}
 .date{color:var(--soft);font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .sub{color:var(--soft);font-size:13px;margin:1px 0 6px}
-ul{margin:0;padding-left:18px}li{margin:3px 0;color:#2a2a2a}li::marker{color:var(--faint)}
+ul{margin:0;padding-left:18px}li{margin:3px 0;color:#2a2a2a}li::marker{color:var(--deco)}
 .sub2{margin:12px 0 2px;font-size:14px;font-weight:600}
 .sub2 .date{font-weight:400;margin-left:8px}
 .tags{color:var(--soft);font-size:12px;margin:2px 0 6px;letter-spacing:.01em}
@@ -66,7 +66,7 @@ header footer{margin:22px 0 0;padding:0;border:0;text-align:left;font-size:11px}
 .tabs a::before{display:none}.tabs a:hover{color:var(--ink)}.tabs a.on{color:var(--ink)}.tabs a.on::after{transform:scaleX(1)}
 .panel section{display:none;grid-template-columns:minmax(0,1fr);border:0;padding:0;margin:0}
 .panel section.on{display:block}
-.panel section h2{display:none}
+.panel section h2{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 .sklist li{padding:7px 0;grid-template-columns:200px minmax(0,1fr)}
 .sklist li:first-child{padding-top:0}
