@@ -6,7 +6,7 @@ show(location.hash.slice(1));
 /* scale content so each column fills the screen exactly */
 const wide=matchMedia('(min-width:961px)');
 const fit=()=>{const sec=document.querySelector('.panel section.on'),pn=document.querySelector('.panel'),tb=document.querySelector('.tabs');
-  if(sec){sec.style.zoom=1;if(wide.matches){const room=pn.clientHeight-tb.offsetHeight-parseFloat(getComputedStyle(tb).marginBottom)-parseFloat(getComputedStyle(pn).paddingTop)-parseFloat(getComputedStyle(pn).paddingBottom)-2;let lo=.6,hi=1.25;for(let i=0;i<14;i++){const m=(lo+hi)/2;sec.style.zoom=m;(sec.getBoundingClientRect().height<=room?lo=m:hi=m)}sec.style.zoom=lo;}}
+  if(sec){sec.style.zoom=1;if(wide.matches&&sec.id!=='home'){const room=pn.clientHeight-tb.offsetHeight-parseFloat(getComputedStyle(tb).marginBottom)-parseFloat(getComputedStyle(pn).paddingTop)-parseFloat(getComputedStyle(pn).paddingBottom)-2;let lo=.6,hi=1.25;for(let i=0;i<14;i++){const m=(lo+hi)/2;sec.style.zoom=m;(sec.getBoundingClientRect().height<=room?lo=m:hi=m)}sec.style.zoom=lo;}}
   const hd=document.querySelector('header'),inner=hd.querySelector('.hfit');if(inner){inner.style.zoom=1;if(wide.matches){const room=hd.clientHeight-40;let lo=.6,hi=1.25;for(let i=0;i<14;i++){const m=(lo+hi)/2;inner.style.zoom=m;(inner.getBoundingClientRect().height<=room?lo=m:hi=m)}inner.style.zoom=lo;}}};
 tabs.forEach(t=>t.addEventListener('click',()=>requestAnimationFrame(fit)));
 addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);addEventListener('load',fit);fit();}
