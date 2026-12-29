@@ -2,12 +2,6 @@
 
 Personal portfolio website: https://www.manishkatel.com.np/
 
-A single-page site with a sticky sidebar (animated avatar, skills and links) and three tabs:
-
-- **Home**: a short video introduction with English captions, and an About section
-- **Experience**: research assistant work at Southern Miss
-- **Projects**: Data Analyzer, GoldenHub and others
-
 Plain HTML, CSS and JavaScript. No build step and no libraries.
 
 ## Folder layout
